@@ -103,6 +103,16 @@
 								<p>Hello! I like your photographs</p>
 							</div>
 						</li>
+
+						<li>
+							<div>
+								<strong>chocowinter</strong>
+								wrote on <small><?php echo get_time_tag("2026-11-26T21:30:10+00:00"); ?></small>
+							</div>
+							<div>
+								<p>hello! i like the kitty gif is so cute✨</p>
+							</div>
+						</li>
 					</ol>
 
 					<hr class="dashed" />
