@@ -49,7 +49,7 @@
 				?>
 
 				<div class="comment-section">
-					<h2>Comments <small>(1)</small></h2>
+					<h2>Comments <small>(6)</small></h2>
 
 					<!--p>No comments yet. Be the first!</p-->
 
