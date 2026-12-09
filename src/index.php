@@ -175,7 +175,7 @@ HTML;
 
 						$html = array_map(
 							function ($year) use ($WINTER_CURRENT_YEAR) {
-								$html = "<a href=\"/?_theme=winter-{$year}\" class=\"_dotted\">Winter&nbsp;${year}</a>";
+								$html = "<a href=\"/?_theme=winter-{$year}\" class=\"_dotted\">Winter&nbsp;{$year}</a>";
 
 								if ($year === $WINTER_CURRENT_YEAR) {
 									$html = <<<HTML

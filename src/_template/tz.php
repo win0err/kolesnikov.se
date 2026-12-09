@@ -1,8 +1,8 @@
 <?php
 
 function init_tz() {
-	$off = trim(`date +%z`);
-	$abbr = trim(`date +%Z`);
+	$off = trim(shell_exec('date +%z'));
+	$abbr = trim(shell_exec('date +%Z'));
 
 	$sign = $off[0] === '+' ? 1 : -1;
 
