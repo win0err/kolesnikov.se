@@ -29,7 +29,7 @@
 				<p><?php echo get_image_html('blog/spring-in-moscow-2023/05-long-shadow.jpg'); ?></p>
 				<p><?php echo get_image_html('blog/spring-in-moscow-2023/06-street-sweepers.jpg'); ?></p>
 				<p><?php echo get_image_html('blog/spring-in-moscow-2023/08-a-tree.jpg'); ?></p>
-				<p><?php echo get_image_html('blog/spring-in-moscow-2023/09-сoncert-stage-at-bauman-garden.jpg'); ?></p>
+				<p><?php echo get_image_html('blog/spring-in-moscow-2023/09-concert-stage-at-bauman-garden.jpg'); ?></p>
 				<p><?php echo get_image_html('blog/spring-in-moscow-2023/10-selfie.jpg'); ?></p>
 
 				<h2>April</h2>
