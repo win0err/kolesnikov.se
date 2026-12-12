@@ -23,101 +23,74 @@
 				<h2>Reading Books</h2>
 
 				<p>
-					I am reading a bunch of books in parallel:
+					I am reading a bunch of books in parallel.
+					In fact, I haven’t updated this page since 2025 &mdash; that’s why there are so many finished books.
 				</p>
 
+				<h3>Fiction</h3>
+
 				<ul>
-					<li>“One Hundred Years of Solitude” by Gabriel García Márquez <img src="/assets/attention/finished.gif" alt="finished" />,</li>
-					<li>“Points and Lines” by Seichō Matsumoto <img src="/assets/attention/finished.gif" alt="finished" /></li>
-					<li>“The Sound of Waves” by Yukio Mishima.</li>
+					<li>“The Picture of Dorian Gray” by Oscar Wilde <img src="/assets/attention/finished.gif" alt="finished" />,</li>
+					<li>“Good Omens” by Terry Pratchett & Neil Gaiman <img src="/assets/attention/finished_black.gif" alt="finished" />,</li>
+					<li>“Brave New World” by Aldous Huxley <img src="/assets/attention/finished.gif" alt="finished" />,</li>
+					<li>“The Temple of the Golden Pavilion” by Yukio Mishima <img src="/assets/attention/finished_black.gif" alt="finished" />,</li>
+					<li>“A Tale of Two Cities” by Charles Dickens &mdash; just started.</li>
+				</ul>
+
+				<h3>Non-fiction</h3>
+
+				<ul>
+					<li>“Above the Clouds” by Anatoli Boukreev <img src="/assets/attention/cool.gif" alt="cool" /> <img src="/assets/attention/finished.gif" alt="finished" />,</li>
+					<li>“Alpha Centauri. A documentary poem about astronauts who have never been to space” by Alexander Plotnikov <img src="/assets/attention/finished_black.gif" alt="finished" />
+						&mdash; I liked these short stories about Soviet astronauts,</li>
+					<li>“Design as Art” by Bruno Munari,</li>
+					<li>“Yes Man” by Danny Wallace.</li>
 				</ul>
 
 				<h2>Playing Games</h2>
 
-				<h3>PC</h3>
-
-				<p>I wanted to play my 20-year-old games smoothly (LOL), so I upgraded my gaming setup with an <i>NVIDIA GTX 1080 Ti</i> e-GPU.</p>
-
 				<p>
-					Since the last update of this page, I have finished  <i>GTA III</i>.
-					From time to time, I play <i>Half-Life</i> and <i>Counter-Strike: Source</i>
-					on my <a href="/about.html#uses" title="Uses">19-inch LaCie Electron Blue IV</a> CRT monitor.
-				</p>
-
-
-				<h3>Consoles</h3>
-
-				<p>
-					I’ve spent 74 hours playing <i>Persona 4 Golden</i> on my <i>PlayStation Vita</i>, but I haven’t played this game in 2025.<br />
-					Sometimes in the evenings, I play <i>TES: Skyrim</i> on my <i>PlayStation 5</i>.
+					Sometimes in the evenings, I play <i>TES: Skyrim</i> on my <i>PlayStation 5</i>
+					and <i>Half-Life 2</i> on my laptop connected to a <a href="/about.html#uses" title="Uses">19-inch LaCie Electron Blue IV</a> CRT monitor.
 				</p>
 
 
 				<h2>Watching Movies & TV Series</h2>
 
-				<p>From time to time, I watch random movies and TV series in the evenings.</p>
+				<p>From time to time, I watch random movies and TV series in the evenings (like Clarkson’s Farm).</p>
 
 				<h2>Taking Photos</h2>
 
 				<p>
-					I mainly shoot everyday life with my <i>Nikon 28Ti</i>.
-					To snap some pics of the houseplants my girlfriend grows, I picked up a <i>Nikon 60mm f/2.8G</i> macro lens,
-					along with a <i>Nikon 85mm f/1.8D</i> just to add to my collection of D-series lenses.
+					I mainly shoot everyday life with my <i>Nikon 28Ti</i>. I brought back seven rolls of film from my trip to Japan.
 				</p>
 
 				<p>
-					I also had a cool nude photoshoot in February, and you can check out the results
-					on my <a href="/photography.html">photography page</a>!
+					I hope I’ll finish two articles for my blog in 2026. The first one is about my trip to Spitsbergen (Svalbard), and the second one &mdash; about my trip to Japan mentioned above.
 				</p>
 
 				<h2>Playing Guitar</h2>
 
 				<p>
-					For my anniversary, I decided to update my guitar gear.
-					I began by purchasing an <i>Epiphone Thunderbird 60s Bass</i> in Tobacco Sunburst, which I absolutely love.
-					Three months later, I added a <i>Fender Player II Stratocaster</i> in 3-Color Sunburst to my collection,
-					complementing my <i>Epiphone Les Paul Special II</i> in Heritage Cherry Sunburst.
+					I’ve improved my guitar skills pretty well in 2026!
+					As a reward, I bought an absolutely beautiful <i>Yamaha SBV-J1</i> bass guitar (it’s a limited Japanese edition &mdash; only 100 were produced).
 				</p>
+
+				<h2>Programming & Homelabbing</h2>
+
+				<p>I’m solving Advent of Code 2026.</p>
 
 				<p>
-					I replaced the strings on my bass with <i>Dunlop Stainless Steel Flatwound Bass Strings (50-110)</i>,
-					which have given it a more vintage sound.
+					My homelab is getting better.
+					I’ve bought a Lenovo ThinkStation P330 Tiny (Intel i9-9900, 32 GB RAM, NVIDIA T1000 8GB). Now it serves as a server for my self-hosted services (like Matrix server, LLM gateway, Hermes agent).
+					Thanks to LLMs, I started building a smart home: I’ve fixed the integration with my intercom provider, vibecoded the integration with my vacuum cleaner.
+					Next, I want to control the grow lights for my plants.
+					I also want to set up a virtual sunrise and sunset, so it’s easier to wake up on short winter days.
 				</p>
-
-				<p>
-					To complete my setup, I also invested in an <i>Orange Crush Bass 25</i> combo amplifier for my bass guitar,
-					a <i>VOX VT20X</i> for my electric guitars, and a super cute <i>Orange Crush Mini</i>.
-				</p>
-
-				<p>
-					Additionally, I got my first pedals:
-					a <i>VOX WAH V847-A</i>,
-					a germanium <i>Dunlop JDF2 Fuzz Face Distortion</i> (which sounds great with my Strat!),
-					and an <i>Electro-Harmonix Nano Looper 360</i>.
-				</p>
-
-				<p>	With these additions, my gear is now better than ever!</p>
-
-
-				<h2>Programming</h2>
-
-				<p>This month, I plan to release a new version of <a href="https://github.com/win0err/gnome-runcat/" target="_blank" rel="noopener noreferrer nofollow">GNOME RunCat</a> with several new features.</p>
-
-				<p>
-					There are some plans for this blog.
-					First of all, I’m going to publish a photo post with summer photos.
-					Secondly, I’m thinking about posting photos of the cool gadgets I use on the <a href="/about.html#uses">Uses</a> page.
-				</p>
-
-
-				<h2>Doing Science</h2>
-
-				<p>I’m still <del>writing a research paper on my PhD research</del> procrastinating.</p>
-
 
 				<h2>Working</h2>
 
-				<p>Finally, I’m currently working as a software engineer at VK.com.</p>
+				<p>Finally, I’m currently working as a software engineer at VK.com. I thought LLMs would help me with my work-life balance, but somehow there’s even more work now…</p>
 			</main>
 
 			<hr class="styled styled--dynamite" />

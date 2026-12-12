@@ -29,7 +29,7 @@ if ($file === 'index') {
 		<div class="header__avatar">
 			<img src="/assets/avatar.jpg" alt="Sergei Kolesnikov">
 		</div>
-		<h1 class="header__title">Welcome to Sergei&nbsp;Kolesnikov's personal home page!</h1>
+		<h1 class="header__title">Welcome to Sergei&nbsp;Kolesnikov’s personal home page!</h1>
 		<nav class="header__menu"><ul>{$print_menu($pages)}</ul></nav>
 	</header>
 	HEADER;
@@ -38,7 +38,7 @@ if ($file === 'index') {
 } else {
 	echo <<< HEADER
 	<header class="header header--small">
-		<span class="header__title">Sergei Kolesnikov's Web Corner</span>
+		<span class="header__title">Sergei Kolesnikov’s Web Corner</span>
 		<nav class="header__menu"><ul>{$print_menu($pages)}</ul></nav>
 	</header>
 	HEADER;
