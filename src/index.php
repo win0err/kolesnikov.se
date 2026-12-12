@@ -1,5 +1,6 @@
+<?php require '_template/default-theme.php'; ?>
 <!DOCTYPE html>
-<html lang="en" class="_theme--black">
+<html lang="en" class="<?php echo $DEFAULT_THEME_CLASS; ?>">
 	<head>
 		<?php require '_template/meta.php'; ?>
 		<?php require '_template/is_winter.php'; ?>
@@ -47,6 +48,10 @@
 
 				<ul>
 					<li>
+						Winter is here, bringing a <a href="/?_theme=winter-2027">snowy night</a> and twinkling holiday lights to my website!
+					</li>
+
+					<li>
 						<a href="/?_theme=winter-2026">The Northern Lights</a> are now visible on my website — the New Year holidays are coming!
 						<br />
 						Update: Removed until December 2026 ;-)
@@ -65,16 +70,6 @@
 					</li>
 
 					<li>Now I have a “<a href="/now.html">now</a>” page!</li>
-
-					<li>
-						I've posted 19 photos taken in
-						<a href="/blog/summer-and-autumn-2023.html">the summer and autumn 2023</a>.
-					</li>
-
-					<li>
-						I've published <a href="/blog/spring-in-moscow-2023.html">a new post with photos</a>
-						of spring 2023 in Moscow.
-					</li>
 				</ul>
 
 				<p><a href="/news.html">Older news…</a></p>

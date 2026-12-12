@@ -27,9 +27,11 @@
 
 	<div class="footer__image">
 		<?php
-			echo $IS_WINTER
-			? '<img src="/assets/winter/christmas-tree.gif" alt="Christmas tree" />'
-			   : '<img src="/assets/cat.gif" alt="White cat" />';
+			if ($IS_WINTER) {
+				echo '<div class="footer-winter-image"></div>';
+			} else {
+				echo '<img src="/assets/cat.gif" alt="" />';
+			}
 		?>
 	</div>
 </footer>

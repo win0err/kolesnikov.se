@@ -1,5 +1,6 @@
+<?php require '_template/default-theme.php'; ?>
 <!DOCTYPE html>
-<html lang="en" class="_theme--black">
+<html lang="en" class="<?php echo $DEFAULT_THEME_CLASS; ?>">
 	<head>
 		<?php require '_template/meta.php'; ?>
 		<title>Sergei Kolesnikov's Blog</title>

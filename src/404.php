@@ -1,5 +1,6 @@
+<?php require '_template/default-theme.php'; ?>
 <!doctype html>
-<html lang="en" class="_theme--black">
+<html lang="en" class="<?php echo $DEFAULT_THEME_CLASS; ?>">
 	<head>
 		<?php require '_template/meta.php'; ?>
 		<meta name="robots" content="noindex, follow" />

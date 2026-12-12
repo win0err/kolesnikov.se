@@ -1,14 +1,6 @@
 <?php if (!isset($IS_WINTER)) require __DIR__ . '/is_winter.php'; ?>
 <script>
-	<?php
-		if ($IS_WINTER) echo <<<JS
-
-		window.addEventListener('DOMContentLoaded', () => {
-			document.documentElement.classList.remove('_theme--black')
-			document.documentElement.classList.add('_theme--winter-{$WINTER_CURRENT_YEAR}')
-		})
-		JS;
-	?>
+	const CURRENT_WINTER_THEME = 'winter-<?php echo $WINTER_CURRENT_YEAR; ?>'
 
 	const AVAILABLE_THEMES = ['black', 'sky', 'space', 'panther', 'tonsky']
 	<?php
@@ -23,12 +15,16 @@
 		if (!AVAILABLE_THEMES.includes(newTheme)) return
 
 		localStorage.setItem('theme', newTheme)
+		localStorage.setItem('theme-winter', CURRENT_WINTER_THEME)
 	}
 
 	const applyCurrentTheme = () => {
 		const theme = localStorage.getItem('theme')
+		const lastSeenWinterTheme = localStorage.getItem('theme-winter')
 
-		if (theme && AVAILABLE_THEMES.includes(theme)) {
+		const hasSeenCurrentWinterTheme = lastSeenWinterTheme === CURRENT_WINTER_THEME
+
+		if (theme && hasSeenCurrentWinterTheme && AVAILABLE_THEMES.includes(theme)) {
 			document.documentElement.classList.remove(...AVAILABLE_THEMES.map(name => `_theme--${name}`))
 			document.documentElement.classList.add(`_theme--${theme}`)
 		}

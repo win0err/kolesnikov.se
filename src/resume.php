@@ -1,5 +1,6 @@
+<?php require '_template/default-theme.php'; ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="<?php echo $DEFAULT_THEME_CLASS; ?>">
 
 <head>
 	<?php include '_template/meta.php'; ?>

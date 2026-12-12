@@ -1,5 +1,6 @@
+<?php require '_template/default-theme.php'; ?>
 <!DOCTYPE html>
-<html lang="en" class="_theme--black">
+<html lang="en" class="<?php echo $DEFAULT_THEME_CLASS; ?>">
 	<head>
 		<?php require '_template/meta.php'; ?>
 		<title>Sergei Kolesnikov's website news and updates</title>
@@ -20,6 +21,14 @@
 											  style="vertical-align: middle;"
 											  src="/assets/rss.gif"></a>
 				</h1>
+
+				<h2>2026</h2>
+
+				<ul>
+					<li>
+						Winter is here, bringing a <a href="/?_theme=winter-2027">snowy night</a> and twinkling holiday lights to my website!
+					</li>
+				</ul>
 
 				<h2>2025</h2>
 

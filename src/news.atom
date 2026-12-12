@@ -12,10 +12,24 @@
 	</author>
 
 	<!-- Don't forget to update -->
-	<updated>2025-06-13T17:05:00+03:00</updated>
+	<updated>2026-12-12T18:00:00+03:00</updated>
 
 	<!-- id: UUIDv5(title) -->
 	<!-- $ uuidgen -n@dns --sha1 -N"title" -->
+
+	<entry>
+		<id>urn:uuid:966988f9-9609-543c-9f76-b4ad006a513c</id>
+		<title>Website Update #16</title>
+		<published>2026-12-12T18:00:00+03:00</published>
+		<updated>2026-12-12T18:00:00+03:00</updated>
+		<content type="html">
+			<![CDATA[
+					 <p>
+					 Winter is here, bringing a <a href="https://kolesnikov.se/?_theme=winter-2027">snowy night</a> and twinkling holiday lights to my website!
+					 </p>
+			]]>
+		</content>
+	</entry>
 
 	<entry>
 		<id>urn:uuid:3842c6d4-eb65-5502-85d6-ec30d6843f92</id>

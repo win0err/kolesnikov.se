@@ -48,75 +48,16 @@
 
 /* start: winter themes */
 
-._theme--winter-2026 {
-	--background: url('/assets/backgrounds/aurora.png') no-repeat 50% 0 / 100%, url('/assets/backgrounds/snow/snow02.gif'), #00a0f0;
-	--text-color: #000;
-
-	--snow-shadow-s: 0px -1px #fff;
-	--snow-shadow-l: 0px -1.5px #fff;
-}
-
-._theme--winter-2026,
-._theme--winter-2025 {
-	cursor: url('/assets/cursors/christmas-tree.cur'), default;
-}
-
-._theme--winter-2025 {
-	--background: url('/assets/backgrounds/jwsnow1g.gif'), #7bb6ed;
-	--text-color: #080822;
-
-	--snow-shadow-s: 0px -1px #fff;
-	--snow-shadow-l: 0px -1.5px #fff;
-}
-
-._theme--winter-2026 .header__avatar,
-._theme--winter-2025 .header__avatar {
-	box-shadow: var(--snow-shadow-l);
-}
-
-._theme--winter-2026 h1, ._theme--winter-2026 h2,
-._theme--winter-2025 h1, ._theme--winter-2025 h2 {
-	text-shadow: var(--snow-shadow-l);
-}
-
-._theme--winter-2026 h3, ._theme--winter-2026 h4,
-._theme--winter-2025 h3, ._theme--winter-2025 h4 {
-	text-shadow: var(--snow-shadow-s);
-}
-
-._theme--winter-2026 main h1,
-._theme--winter-2025 main h1 {
-	text-shadow: none;
-	filter: drop-shadow(var(--snow-shadow-l));
-}
-
-._theme--winter-2026 main h2,
-._theme--winter-2025 main h2 {
-	text-shadow: none;
-	filter: drop-shadow(var(--snow-shadow-s));
-}
-
-
-._theme--winter-2024 {
-	--link-color: #fff;
-	--link-visited-color: #cdccf0;
-
-	--background: url('/assets/backgrounds/snowbg.gif');
-	--text-color: #fff;
-}
-
-._theme--winter-2023 {
-	--link-color: #fff;
-	--link-visited-color: #cdccf0;
-
-	--background: url('/assets/winter/christmas-lights-2.gif') repeat-x, url('/assets/backgrounds/winter.gif');
-	--text-color: #fff;
+[class*="_theme--winter"] {
+	--header-winter-lights: url('/assets/winter/christmas-lights-2.gif');
+	--header-winter-lights-height: 24px;
+	--header-winter-lights-offset: 24px;
 }
 
 [class*="_theme--winter"] body::before {
-	height: 24px; /* height of /assets/winter/christmas-lights-2.gif*/
+	height: var(--header-winter-lights-height);
 	width: 100vw;
-	background: url('/assets/winter/christmas-lights-2.gif') repeat-x;
+	background: var(--header-winter-lights) repeat-x;
 	position: absolute;
 	content: ' ';
 	top: 0;
@@ -127,7 +68,7 @@
 }
 
 [class*="_theme--winter"] .header {
-	margin-top: 24px; /* height of /assets/winter/christmas-lights-2.gif*/
+	margin-top: var(--header-winter-lights-offset);
 }
 
 [class*="_theme--winter"] .footer {
@@ -147,6 +88,107 @@
 	width: 1em;
 	margin-right: .1em;
 	margin-bottom: 2px;
+}
+
+[class*="_theme--winter"] .header__avatar {
+	box-shadow: var(--snow-shadow-l);
+}
+
+[class*="_theme--winter"] h1,
+[class*="_theme--winter"] h2 {
+	text-shadow: var(--snow-shadow-l);
+}
+
+[class*="_theme--winter"] h3,
+[class*="_theme--winter"] h4 {
+	text-shadow: var(--snow-shadow-s);
+}
+
+[class*="_theme--winter"] main h1 {
+	text-shadow: none;
+	filter: drop-shadow(var(--snow-shadow-l));
+}
+
+[class*="_theme--winter"] main h2 {
+	text-shadow: none;
+	filter: drop-shadow(var(--snow-shadow-s));
+}
+
+.footer-winter-image {
+	display: inline-block;
+	width: var(--footer-winter-image-size, 64px);
+	height: var(--footer-winter-image-size, 64px);
+	background: var(--footer-winter-image, url('/assets/winter/christmas-tree.gif')) center / contain no-repeat;
+	image-rendering: pixelated;
+}
+
+._theme--winter-2023 {
+	--link-color: #fff;
+	--link-visited-color: #cdccf0;
+
+	--background: url('/assets/backgrounds/winter.gif');
+	--text-color: #fff;
+}
+
+._theme--winter-2024 {
+	--link-color: #fff;
+	--link-visited-color: #cdccf0;
+
+	--background: url('/assets/backgrounds/snowbg.gif');
+	--text-color: #fff;
+}
+
+._theme--winter-2025 {
+	cursor: url('/assets/cursors/christmas-tree.cur'), default;
+
+	--background: url('/assets/backgrounds/jwsnow1g.gif'), #7bb6ed;
+	--text-color: #080822;
+
+	--snow-shadow-s: 0px -1px #fff;
+	--snow-shadow-l: 0px -1.5px #fff;
+}
+
+._theme--winter-2026 {
+	cursor: url('/assets/cursors/christmas-tree.cur'), default;
+
+	--background: url('/assets/backgrounds/aurora.png') no-repeat 50% 0 / 100%, url('/assets/backgrounds/snow/snow02.gif'), #00a0f0;
+	--text-color: #000;
+
+	--snow-shadow-s: 0px -1px #fff;
+	--snow-shadow-l: 0px -1.5px #fff;
+}
+
+._theme--winter-2027 {
+	cursor: url('/assets/cursors/christmas-tree.cur'), default;
+
+	--header-winter-lights: url('/assets/winter/flashingxmaslightborder.gif');
+	--header-winter-lights-height: 22px;
+	--header-winter-lights-offset: 6px;
+
+	--footer-winter-image: url('/assets/winter/christmas-cats.gif');
+	--footer-winter-image-size: 100px;
+
+	--link-color: #fff;
+	--link-visited-color: #cdccf0;
+
+	--background: url('/assets/backgrounds/snow/snow-seamless-transparent-60frames.gif'), #04041d;
+	--text-color: #fff;
+}
+
+._theme--winter-2027 main h1::before,
+._theme--winter-2027 main h2::before {
+	filter: drop-shadow(0px -1.5px #fff);
+}
+
+._theme--winter-2027 .header__avatar::before {
+	content: "";
+	position: absolute;
+	top: -6%;
+	left: 25%;
+	width: 64%;
+	height: 46%;
+	background: url('/assets/winter/santa-hat-retro-100.png') center / contain no-repeat;
+	pointer-events: none;
 }
 
 /* end: winter themes */

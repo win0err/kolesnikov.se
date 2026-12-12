@@ -58,7 +58,7 @@ hr.styled--dynamite {
 }
 
 hr.styled--winter,
-._theme--winter hr.unstyled {
+[class*="_theme--winter"] hr.unstyled {
 	border: none;
 	background: url('/assets/winter/christmas-lights.gif');
 	background-position-x: 3px;
