@@ -59,7 +59,7 @@
 							<a href="https://vk.company/en/" target="_blank"
 								rel="noopener noreferrer nofollow">VK.com</a>
 						</strong>
-						<i class="resume-record__dates"><time datetime="2024-03">March 2022</time>&ndash;present</i>
+						<i class="resume-record__dates"><time datetime="2024-03">March 2024</time>&ndash;present</i>
 					</div>
 
 					<div class="resume-record__position">Software Engineer</div>
@@ -126,7 +126,7 @@
 				<li class="resume-record">
 					<div class="resume-record__heading">
 						<strong class="resume-record__title">Tendertech</strong>
-						<i class="resume-record__dates"><time datetime="2017-11">November 2019</time>&ndash;<time datetime="2019-02">February 2019</time></i>
+						<i class="resume-record__dates"><time datetime="2017-11">November 2017</time>&ndash;<time datetime="2019-02">February 2019</time></i>
 					</div>
 
 					<div class="resume-record__position">Software Engineer</div>
@@ -250,7 +250,7 @@
 				<li><b>Programming Languages:</b> JavaScript/TypeScript &mdash; main languages, also write in Go, Python, PHP and C</li>
 				<li><b>Web Development:</b> HTML, CSS (SASS, PostCSS), Vue and React frameworks</li>
 				<li><b>DBMS:</b> MySQL/MariaDB, PostgreSQL, SQLite, Redis</li>
-				<li><b>Tools:</b> UNIX-like ОС (Linux/BDS/macOS), Git, LaTeX, make, Vite, Webpack, Podman/Docker</li>
+				<li><b>Tools:</b> UNIX-like OS (Linux/BSD/macOS), Git, LaTeX, make, Vite, Webpack, Podman/Docker</li>
 			</ul>
 
 			<h2>Languages</h2>
