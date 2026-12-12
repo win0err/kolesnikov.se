@@ -43,7 +43,7 @@ $form = array_map(
 if (!$form['captcha']) {
 	http_response_code(400);
 
-	exit('400 Bad Request. Captcha is wrong. Seems like you\'re a robot -_-');
+	exit('400 Bad Request. Captcha is wrong. Seems like you’re a robot -_-');
 }
 
 if (!$form['name'] || !$form['message']) {
@@ -68,7 +68,7 @@ $too_many_links = substr_count($content_to_check, 'https://') > 3;
 if ($contains_blocked_words || $too_many_links) {
 	http_response_code(400);
 
-	exit('400 Bad Request. Seems like you\'re a spammer (⩺_⩹)');
+	exit('400 Bad Request. Seems like you’re a spammer (⩺_⩹)');
 }
 
 $nickname = $form['website']
@@ -96,7 +96,7 @@ HTML Snippet:
 		wrote on <small><?php echo get_time_tag("{$time_rfc3339}"); ?></small>
 	</div>
 	<div>
-		<!-- Don't forget to format the code below -->
+		<!-- Don’t forget to format the code below -->
 		<p>{$message_html}</p>
 	</div>
 </li>

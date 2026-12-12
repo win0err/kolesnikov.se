@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:base="https://kolesnikov.se/">
 	<id>https://kolesnikov.se/news.atom</id>
-	<title>Sergei Kolesnikov's website news and updates</title>
+	<title>Sergei Kolesnikov’s website news and updates</title>
 	<subtitle>News and update announcements</subtitle>
 	<link rel="self" type="application/atom+xml" href="https://kolesnikov.se/news.atom" />
 	<link rel="alternate" type="text/html" href="https://kolesnikov.se/news.html" />
@@ -11,7 +11,7 @@
 		<uri>https://kolesnikov.se/</uri>
 	</author>
 
-	<!-- Don't forget to update -->
+	<!-- Don’t forget to update -->
 	<updated>2026-12-12T18:00:00+03:00</updated>
 
 	<!-- id: UUIDv5(title) -->
@@ -55,7 +55,7 @@
 		<content type="html">
 			<![CDATA[
 					 <p>
-					 I've just updated my “<a href="https://kolesnikov.se/photography.html">Photography</a>” page
+					 I’ve just updated my “<a href="https://kolesnikov.se/photography.html">Photography</a>” page
 					 with a fresh collection of photos, including stunning portraits!
 					 </p>
 			]]>
@@ -101,7 +101,7 @@
 		<content type="html">
 			<![CDATA[
 					 <p>
-					 I've posted 19 photos taken in <a href="https://kolesnikov.se/blog/summer-and-autumn-2023.html">the summer and autumn 2023</a>.
+					 I’ve posted 19 photos taken in <a href="https://kolesnikov.se/blog/summer-and-autumn-2023.html">the summer and autumn 2023</a>.
 					 </p>
 			]]>
 		</content>
@@ -115,7 +115,7 @@
 		<content type="html">
 			<![CDATA[
 					 <p>
-					 I've published <a href="https://kolesnikov.se/blog/spring-in-moscow-2023.html">a new post with photos</a> of spring 2023 in Moscow.
+					 I’ve published <a href="https://kolesnikov.se/blog/spring-in-moscow-2023.html">a new post with photos</a> of spring 2023 in Moscow.
 					 </p>
 			]]>
 		</content>
@@ -144,7 +144,7 @@
 		<content type="html">
 			<![CDATA[
 					 <p>
-					 I've started a new category on my <a href="https://kolesnikov.se/blog.html">blog</a> with photo posts.
+					 I’ve started a new category on my <a href="https://kolesnikov.se/blog.html">blog</a> with photo posts.
 					 Entries in this category are marked with a camera icon.<br />
 					 The first publication is “<a href="https://kolesnikov.se/blog/moscow-jan-feb-2023.html">Moscow in January and February</a>”.
 					 </p>
@@ -160,7 +160,7 @@
 		<content type="html">
 			<![CDATA[
 					 <p>
-					 I've adjusted the layout of the website, making it responsive, but nevertheless, it's still <i>best viewed on 800×600</i>.
+					 I’ve adjusted the layout of the website, making it responsive, but nevertheless, it’s still <i>best viewed on 800×600</i>.
 						<br />
 						Bonus content — Panther color scheme!
 					 </p>
@@ -176,7 +176,7 @@
 		<content type="html">
 			<![CDATA[
 					 <p>
-					 I've added <a href="https://kolesnikov.se/photography.html">a bunch of new photos</a>
+					 I’ve added <a href="https://kolesnikov.se/photography.html">a bunch of new photos</a>
 					 </p>
 			]]>
 		</content>
@@ -190,7 +190,7 @@
 		<content type="html">
 			<![CDATA[
 					 <p>
-					 I've added a bit of New Year's spirit to the site. Please leave a message in <a href="https://kolesnikov.se/guestbook.html">the guestbook</a> if you like the New Year's  decorations on the website. Update: Removed until December 2023 ;-)
+					 I’ve added a bit of New Year’s spirit to the site. Please leave a message in <a href="https://kolesnikov.se/guestbook.html">the guestbook</a> if you like the New Year’s  decorations on the website. Update: Removed until December 2023 ;-)
 					 </p>
 			]]>
 		</content>
@@ -232,7 +232,7 @@
 		<content type="html">
 			<![CDATA[
 					 <p>
-					 There's <a href="https://kolesnikov.se/blog/there-is-life-here.html">life on my blog</a> now.
+					 There’s <a href="https://kolesnikov.se/blog/there-is-life-here.html">life on my blog</a> now.
 					 </p>
 			]]>
 		</content>

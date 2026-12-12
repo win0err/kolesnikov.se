@@ -3,7 +3,7 @@
 <html lang="en" class="<?php echo $DEFAULT_THEME_CLASS; ?>">
 	<head>
 		<?php require '_template/meta.php'; ?>
-		<title>Sergei Kolesnikov's Blog</title>
+		<title>Sergei Kolesnikov’s Blog</title>
 		<link rel="alternate" title="RSS (Atom Feed) — Blog posts" type="application/atom+xml" href="/blog.atom" />
 
 		<link rel="preload" as="image" href="/assets/camera-flash-static.gif" />
@@ -30,8 +30,8 @@
 				<h1>Blog</h1>
 
 				<p>
-					I like blogs. It's about sharing thoughts, opinions, and feelings on the web about anything.<br />
-					If I could bring one thing back to the internet, it would be blogs. Let's start from this one.
+					I like blogs. It’s about sharing thoughts, opinions, and feelings on the web about anything.<br />
+					If I could bring one thing back to the internet, it would be blogs. Let’s start from this one.
 				</p>
 
 				<p class="va-middle">

@@ -16,7 +16,7 @@
 				<p>
 					<img class="image-smooth" style="float: left; margin: 0 1em 1em 0; height: 2em;" src="assets/guestbook.gif" alt="Guestbook" />
 					Privet, websurfer! <br />
-					Since you've visited my website, please sign the&nbsp;guestbook!
+					Since you’ve visited my website, please sign the&nbsp;guestbook!
 				</p>
 
 				<div class="guestbook-form-holder">
@@ -36,7 +36,7 @@
 						</div>
 
 						<div>
-							<label for="email">Your email <small>(optional, won't be published)</small>:</label>
+							<label for="email">Your email <small>(optional, won’t be published)</small>:</label>
 							<input maxlength="100" id="email" name="email" size="30" />
 						</div>
 
@@ -238,7 +238,7 @@
 						<div class="guestbook-reply">
 							<strong>Sergei Kolesnikov</strong> replied:
 
-							<p>Thanks! I'll be happy to take a look at your website when it's ready!</p>
+							<p>Thanks! I’ll be happy to take a look at your website when it’s ready!</p>
 						</div>
 					</li>
 
@@ -369,7 +369,7 @@
 							<div class="guestbook-reply">
 								<i>Translated message:</i>
 
-								<p>I don't understand how I got here and what I'm doing here.</p>
+								<p>I don’t understand how I got here and what I’m doing here.</p>
 							</div>
 						</div>
 					</li>
@@ -504,7 +504,7 @@
 						<div class="guestbook-reply">
 							<strong>Sergei Kolesnikov</strong> replied:
 
-							<p>I'm glad to hear that!</p>
+							<p>I’m glad to hear that!</p>
 						</div>
 					</li>
 
@@ -532,11 +532,11 @@
 						<div class="guestbook-reply">
 							<strong>Sergei Kolesnikov</strong> replied:
 
-							<p>Thank you! That's very nice to hear!</p>
+							<p>Thank you! That’s very nice to hear!</p>
 
 							<p>
-								That's the reason why those background GIFs were added to the website :D
-								<br /> I'll remove them in mid-January.
+								That’s the reason why those background GIFs were added to the website :D
+								<br /> I’ll remove them in mid-January.
 							</p>
 						</div>
 					</li>

@@ -8,7 +8,7 @@
 	</head>
 
 	<body>
-		<img class="flying-avatar" src="/assets/avatar.jpg" alt="Sergei Kolesnikov's avatar" draggable="false" />
+		<img class="flying-avatar" src="/assets/avatar.jpg" alt="Sergei Kolesnikov’s avatar" draggable="false" />
 		<div class="container">
 			<div class="not-found">
 				<h1 class="not-found__title">404</h1>

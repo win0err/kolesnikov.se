@@ -3,7 +3,7 @@
 <html lang="en" class="<?php echo $DEFAULT_THEME_CLASS; ?>">
 	<head>
 		<?php require __DIR__ . '/../_template/meta.php'; ?>
-		<title>Summer and Autumn 2023 — Sergei Kolesnikov's Blog</title>
+		<title>Summer and Autumn 2023 — Sergei Kolesnikov’s Blog</title>
 	</head>
 
 	<body id="top">

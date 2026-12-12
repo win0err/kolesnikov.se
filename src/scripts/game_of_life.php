@@ -9,7 +9,7 @@ const HEIGHT = 300;
 function generate_next_generation(array $state, int $generation): array {
 	$next_state = [];
 
-	// may be faster, but it's fast enough for my blog
+	// may be faster, but it’s fast enough for my blog
 	for ($y = 0; $y < HEIGHT; $y++) {
 		for ($x = 0; $x < WIDTH; $x++) {
 			$alive_neighbours = @$state[$x-1][$y-1]

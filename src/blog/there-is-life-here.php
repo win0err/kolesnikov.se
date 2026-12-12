@@ -3,7 +3,7 @@
 <html lang="en" class="<?php echo $DEFAULT_THEME_CLASS; ?>">
 	<head>
 		<?php require __DIR__ . '/../_template/meta.php'; ?>
-		<title>There Is Life Here! — Sergei Kolesnikov's Blog</title>
+		<title>There Is Life Here! — Sergei Kolesnikov’s Blog</title>
 		<style type="text/css">
 			#game_of_life {
 				user-select: none;
@@ -28,13 +28,13 @@
 					<time class="blog-article__time" datetime="2022-09-23T17:42:00+03:00">Fri, 23 September 2022</time>
 
 					<p>
-						I've created my implementation of Conway's Game of Life. Well, there's life on my blog now :-) <br />
+						I’ve created my implementation of Conway’s Game of Life. Well, there’s life on my blog now :-) <br />
 						Click on the image or refresh the page to see the next generation.
 					</p>
 
 					<p>
 						<img id="game_of_life" src="/scripts/game_of_life.php"
-							alt="Conway's game of life"
+							alt="Conway’s game of life"
 							title="Click on the image or refresh the page to see the next generation" />
 					</p>
 

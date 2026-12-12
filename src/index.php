@@ -16,7 +16,7 @@
 			}
 		?>
 
-		<title>Sergei Kolesnikov's home page</title>
+		<title>Sergei Kolesnikov’s home page</title>
 
 		<link rel="alternate" title="RSS (Atom Feed) — Website news and updates"
 			type="application/atom+xml" href="/news.atom" />
@@ -31,7 +31,7 @@
 
 			<main>
 				<p>
-					I'm Sergei Kolesnikov (a.k.a. win0err): software engineer, photographer, and professional procrastinator. <br />
+					I’m Sergei Kolesnikov (a.k.a. win0err): software engineer, photographer, and professional procrastinator. <br />
 					I write computer programs and create websites.
 				</p>
 
@@ -39,7 +39,7 @@
 					This is my personal corner of the web. I blog here on topics like engineering, photography, and travel.
 				</p>
 
-				<h2>What's new
+				<h2>What’s new
 					<a href="/news.atom"><img alt="RSS (Atom Feed)"
 											  title="RSS (Atom Feed) — Website news and updates"
 											  style="vertical-align: middle;margin-bottom: 1px;"
@@ -58,7 +58,7 @@
 					</li>
 
 					<li>
-						I've just updated my “<a href="/photography.html">Photography</a>” page
+						I’ve just updated my “<a href="/photography.html">Photography</a>” page
 						with a fresh collection of photos, including stunning portraits!
 					</li>
 
@@ -190,7 +190,7 @@ HTML;
 					}
 				?>
 
-				<h2>Webrings I've joined</h2>
+				<h2>Webrings I’ve joined</h2>
 
 				<p>
 					Webring is one of the simplest and most efficient ways to find content on the Internet.

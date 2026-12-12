@@ -14,7 +14,7 @@
 			You found an Easter egg. Thank you for visiting <a href="/">my website</a>.
 		</p>
 
-		<p>Here's the menu for today:</p>
+		<p>Here’s the menu for today:</p>
 		<?php require '_template/header.php'; ?>
 
 		<?php require_once '_template/script-theme-apply.php'; ?>

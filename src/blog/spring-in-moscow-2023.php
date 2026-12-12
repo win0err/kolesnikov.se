@@ -4,7 +4,7 @@
 
 <head>
 	<?php require __DIR__ . '/../_template/meta.php'; ?>
-	<title>Spring in Moscow — Sergei Kolesnikov's Blog</title>
+	<title>Spring in Moscow — Sergei Kolesnikov’s Blog</title>
 </head>
 
 <body id="top">

@@ -14,15 +14,15 @@
 				<h1>Who is <!-- John Galt -->Sergei Kolesnikov?</h1>
 				<p>
 					<img src="/assets/about.jpg" srcset="/assets/about@2x.jpg 2x"
-					alt="A picture of me" title="That's me :-)" />
+					alt="A picture of me" title="That’s me :-)" />
 				</p>
 				<p>
-					If you're reading this page, that means you want to know a little more about me.
+					If you’re reading this page, that means you want to know a little more about me.
 					Thank you for your interest!
 				</p>
 
 				<p>
-					I'm Sergei Kolesnikov (a.k.a. win0err): software engineer, photographer, and professional procrastinator.
+					I’m Sergei Kolesnikov (a.k.a. win0err): software engineer, photographer, and professional procrastinator.
 					I write computer programs and create websites. Sometimes I contribute to open source projects.
 				</p>
 
@@ -35,12 +35,12 @@
 
 				<h3>Software Development</h3>
 
-				<p>I'm a software engineer at <a href="https://vk.company/en/" target="_blank" rel="noopener noreferrer nofollow">VK.com</a>; details on my <a href="/resume.html">résumé page</a>.</p>
+				<p>I’m a software engineer at <a href="https://vk.company/en/" target="_blank" rel="noopener noreferrer nofollow">VK.com</a>; details on my <a href="/resume.html">résumé page</a>.</p>
 
 				<h3>Academy</h3>
 
 				<p>
-					I did my bachelor's and master's degrees in System & Software Engineering at the MIREA — Russian Technological University. Furthermore, I am a doctoral candidate in computer science and have a lecturer/researcher qualification.
+					I did my bachelor’s and master’s degrees in System & Software Engineering at the MIREA — Russian Technological University. Furthermore, I am a doctoral candidate in computer science and have a lecturer/researcher qualification.
 				</p>
 
 				<p>My research interests are:</p>
@@ -73,7 +73,7 @@
 				<h2>Hobbies & Interests</h2>
 
 				<p>
-					I like to travel around the world. Someday I'll add a map with the places I've visited.
+					I like to travel around the world. Someday I’ll add a map with the places I’ve visited.
 					Furthermore, I shoot portraits and landscapes.
 					<!-- Nikon is the best cameras in the world, I have at least six cameras from this manufacturer. -->
 				</p>
@@ -86,13 +86,13 @@
 				</p>
 
 				<p>
-					Here's a special deal! If you <a href="mailto:sergei@kolesnikov.se">send me an email</a> with a good comment about me, my photos, projects, or whatever, I'll send you a postcard.
-					I'd be interested in reading a short story about you or the place where you live, but it's optional.
-					Don't forget to include your real name and&nbsp;mailing address!
+					Here’s a special deal! If you <a href="mailto:sergei@kolesnikov.se">send me an email</a> with a good comment about me, my photos, projects, or whatever, I’ll send you a postcard.
+					I’d be interested in reading a short story about you or the place where you live, but it’s optional.
+					Don’t forget to include your real name and&nbsp;mailing address!
 					For&nbsp;examples of address formats for each country, please check <a href="https://www.address.post/PAS" target="_blank" rel="noopener noreferrer nofollow">the Universal Postal Union website</a>.
 				</p>
 
-				<p>If you want to send me a postcard, ask me for my address. I'll be happy to receive one in return.</p>
+				<p>If you want to send me a postcard, ask me for my address. I’ll be happy to receive one in return.</p>
 			</main>
 
 			<hr class="styled styled--offroad" />

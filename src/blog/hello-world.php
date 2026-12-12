@@ -3,7 +3,7 @@
 <html lang="en" class="<?php echo $DEFAULT_THEME_CLASS; ?>">
 	<head>
 		<?php require __DIR__ . '/../_template/meta.php'; ?>
-		<title>Hello World! — Sergei Kolesnikov's Blog</title>
+		<title>Hello World! — Sergei Kolesnikov’s Blog</title>
 	</head>
 
 	<body id="top">
@@ -17,14 +17,14 @@
 					<time class="blog-article__time" datetime="2022-07-12T03:09:00+03:00">Tue, 12 July 2022</time>
 
 					<p>
-						Let's be honest: this is not my first attempt at writing a blog.
+						Let’s be honest: this is not my first attempt at writing a blog.
 						I like <a href="https://justinjackson.ca/words.html">words</a>.
 					</p>
 
 					<p>
 						I like to spend time reading blogs and exploring <i>personal</i> home pages.
-						Of course, I'm talking about sites with stories, helpful articles, or just interesting stuff.
-						Typical websites that promote a "personal brand"; sites full of trackers or ads; sites that don't
+						Of course, I’m talking about sites with stories, helpful articles, or just interesting stuff.
+						Typical websites that promote a "personal brand"; sites full of trackers or ads; sites that don’t
 						work without javascript for no reason – they all suck.
 					</p>
 
@@ -32,8 +32,8 @@
 						A site with homemade recipes? Interesting! A blog of a developer who creates compilers? Definitely interesting!
 						A site about bears? A website with a digitized collection of film photos from the 20th century that were found on eBay?
 						The blog of a man who decided to visit every country in the world? A collection of gifs that were popular in 2003?
-						Reviews of old hardware from the early 2000s, written by a guy from Sweden? I'd love to read it!
-						That's what the internet was created for.
+						Reviews of old hardware from the early 2000s, written by a guy from Sweden? I’d love to read it!
+						That’s what the internet was created for.
 					</p>
 
 					<p>

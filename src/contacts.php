@@ -3,7 +3,7 @@
 <html lang="en" class="<?php echo $DEFAULT_THEME_CLASS; ?>">
 	<head>
 		<?php require '_template/meta.php'; ?>
-		<title>Sergei Kolesnikov's contacts</title>
+		<title>Sergei Kolesnikov’s contacts</title>
 	</head>
 
 	<body id="top">

@@ -4,7 +4,7 @@
 
 <head>
 	<?php include '_template/meta.php'; ?>
-	<title>Sergei Kolesnikov's résumé</title>
+	<title>Sergei Kolesnikov’s résumé</title>
 	<link rel="alternate" hreflang="en" type="application/pdf" href="/resume/sergei-kolesnikov-en.pdf" />
 	<link rel="alternate" hreflang="ru" type="application/pdf" href="/resume/sergei-kolesnikov-ru.pdf" />
 </head>
@@ -44,8 +44,8 @@
 			</aside>
 
 			<p>
-				I'm a software engineer from Moscow, Russia. I develop web applications and services.
-				I started my career as a backend developer, but then focused on frontend development because I'm passionate about creating user interfaces.
+				I’m a software engineer from Moscow, Russia. I develop web applications and services.
+				I started my career as a backend developer, but then focused on frontend development because I’m passionate about creating user interfaces.
 				I am a follower of the UNIX philosophy: I prefer to create simple things and add complexity only where it is necessary.
 				I learn quickly, care about detail, and love computer science.
 			</p>
@@ -222,7 +222,7 @@
 				<li>
 					<strong><a href="https://github.com/win0err/gnome-runcat" rel="noopener noreferrer nofollow">RunCat</a></strong>.
 
-					A GNOME Shell extension that shows CPU usage by the cat's running speed
+					A GNOME Shell extension that shows CPU usage by the cat’s running speed
 				</li>
 
 				<li>

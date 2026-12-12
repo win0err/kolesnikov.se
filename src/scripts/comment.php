@@ -31,7 +31,7 @@ $form = array_map(
 if (!$form['captcha']) {
 	http_response_code(400);
 
-	exit('400 Bad Request. Captcha is wrong. Seems like you\'re a robot -_-');
+	exit('400 Bad Request. Captcha is wrong. Seems like you’re a robot -_-');
 }
 
 if (!$form['name'] || !$form['message']) {
@@ -71,7 +71,7 @@ HTML Snippet:
 		wrote on <small><?php echo get_time_tag("{$time_rfc3339}"); ?></small>
 	</div>
 	<div>
-		<!-- Don't forget to format the code below -->
+		<!-- Don’t forget to format the code below -->
 		<p>{$message_html}</p>
 	</div>
 </li>
