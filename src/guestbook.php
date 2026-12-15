@@ -70,6 +70,30 @@
 				<ol reversed>
 					<li>
 						<div>
+							<strong><a href="https://example.com/" target="_blank" rel="noindex nofollow ugc">Timin</a></strong>
+							wrote on <small><?php echo get_time_tag("2026-12-14T22:45:51+00:00"); ?></small>
+						</div>
+						<div>
+							<p>
+								Stopped by from the wiki-web — the humans.txt and PGP key touch is lovely.
+								<b>BOLD</b> claim: <i>this</i> is the best-dressed corner of the old web.
+								<br><br>
+								Keep it up.
+							</p>
+						</div>
+
+						<div class="guestbook-reply">
+							<strong>Sergei Kolesnikov</strong> replied:
+
+							<p>
+								Thank you so much! I’m really happy you noticed those little details and Easter eggs.
+								It means a lot to me! :-)
+							</p>
+						</div>
+					</li>
+
+					<li>
+						<div>
 							<strong>Lux Walton</strong>
 							wrote on <small><?php echo get_time_tag("2026-11-10T19:35:25+00:00"); ?></small>
 						</div>
