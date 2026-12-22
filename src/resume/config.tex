@@ -1,139 +1,174 @@
 % -*- indent-tabs-mode: t; tab-width: 4 -*-
-\usepackage[a4paper, hmargin=20mm, vmargin=20mm, top=20mm]{geometry}
+\usepackage[a4paper, margin=20mm]{geometry}
 
 
-%% Language settings
-\usepackage[utf8]{inputenc}
-\usepackage[T2A]{fontenc}
+%% Language
 \usepackage{polyglossia}
 \setotherlanguages{english,british,russian}
 
 
 %% Show dates
 \usepackage[useregional]{datetime2}
-\DTMlangsetup[en-GB]{ord=raise}  % ^{th}
+\DTMlangsetup[en-GB]{ord=raise}  % 8^{th} November 1994
 
 
-%% File modification date
+%% File modification date ("last updated" line)
 \usepackage{filemod}
 \renewcommand*{\thefilemoddate}[3]{\DTMdisplaydate{#1}{#2}{#3}{-1}}
 
 
 %% Fonts
 \usepackage{fontspec}
-\setmonofont{LiberationMono}[Scale=0.87]
 \setmainfont{LiberationSerif}
+\setmonofont{LiberationMono}[Scale=0.87]
 \setsansfont{LiberationSans}
 
 
-%% Conditional commands
-\usepackage{ifthen, xifthen}  % \ifthenelse, \isempty tests
+%% Graphics and tables
+\usepackage{graphicx}
+\usepackage{tabularx}
 
 
-%% Colored links
-\usepackage[dvipsnames]{xcolor}
+%% Lists
+\usepackage{enumitem}
+
+
+%% Links
+\usepackage{xcolor}
 \definecolor{darkblue}{HTML}{00008B}
 
-\usepackage{hyperref}
-\hypersetup{colorlinks=true, linkcolor=black, urlcolor=darkblue}
+\usepackage[pdfusetitle]{hyperref}
+\hypersetup{
+	colorlinks = true,
+	linkcolor = black,
+	urlcolor = darkblue,
+}
 \urlstyle{same}
 
 
-%% Graphics
-\usepackage{graphicx} % Incude images
-\usepackage{floatflt} % Floating positioning
-
-
-%% Horizontal lists
-\usepackage[inline]{enumitem}
-
-
 %% Settings
-\setcounter{secnumdepth}{0} % Suppress section numbering
-\setlength\parindent{0pt} % Stop paragraph indentation
+\setcounter{secnumdepth}{0}  % unnumbered sections
+\setlength\parindent{0pt}  % no paragraph indent
+
+
+%% Layout
+\newlength{\photowidth}
+\setlength{\photowidth}{3cm}  % photo in the header
+
+\newlength{\photolift}
+\setlength{\photolift}{15.5pt}  % how far the top edge of the photo is above the name's baseline
+
+\newlength{\datewidth}
+\setlength{\datewidth}{2cm}  % date column in \job and \education
+
+\newlength{\columngap}
+\setlength{\columngap}{0.25em}  % between the date column and the text column
+
+\newlength{\summarywidth}
+\setlength{\summarywidth}{\dimexpr 3cm+\columngap\relax}  % label column of the summary
+
+\newlength{\jobsep}
+\setlength{\jobsep}{14.2pt}  % above a \job, except the first one in a section
+
+\newlength{\educationsep}
+\setlength{\educationsep}{4.9pt}  % above an \education, except the first one in a section
 
 
 % ---------
 
 
-%% Title
-\renewcommand{\title}[1]{ {\huge{\textbf{#1}}}}
+%% Name at the top of the page
+\newcommand{\name}[1]{{\huge\textbf{#1}}\par\vspace{6pt}}
 
 
-%% Horizontal list separated by bullet
-\newenvironment{horizontalitemize}
-{ \begin{itemize*}[
-	label={},
-	afterlabel={},
-	itemjoin={{\enskip\textbullet{}\enskip}}
-] }
-{ \end{itemize*} }
+%% Header: name, contacts and summary on the left, photo on the right.
+% The photo takes no space: it just hangs down from the name line, so the text
+% that follows the header starts wherever it would start without the photo.
+\newcommand{\photo}{%
+	\raisebox{\dimexpr-\height+\photolift\relax}[0pt][0pt]{%
+		\includegraphics[width=\photowidth]{userpic}}%
+}
 
-
-%% Compact unordered list
-\newenvironment{compactitemize}
-{ \begin{itemize}[parsep=0pt,label={---}] }
-{ \end{itemize} }
-
-
-%% Super compact unordered list
-\newenvironment{supercompactitemize}
-{ \begin{itemize}[
-  nosep,
-  after=\vspace{.5\baselineskip},
-  before=\vspace{.25\baselineskip},
-  itemsep=.15em,
-  parsep=0pt,
-  label={---}
-] }
-{ \end{itemize} }
-
-
-%% Job entry
-\newcommand{\job}[7]{
-	\filbreak % no page break
-
-	\begin{tabbing}
-		\hspace{2cm}  \= \kill
-		\textbf{#1--} \> \href{#4}{#3}, #5 \\  % from-- Link To Employer, Office Location
-		\textbf{#2}	  \>\+ \textit{#6}	   \\  % to		Position
-
-					  \begin{minipage}{\the\dimexpr\textwidth-2cm\relax}
-						\vspace{2mm}
-					  	#7 % Job Description
-					  \end{minipage}
-	\end{tabbing}
-
-	\vspace{-.25\baselineskip}
+\NewDocumentEnvironment{header}{}{%
+	\par\noindent
+	\begin{minipage}[t]{\dimexpr\textwidth-\photowidth-\columngap\relax}
+}{%
+	\end{minipage}\hfill\photo
+	\par
 }
 
 
-%% Education entry
-\newcommand{\education}[6]{
-	\begin{tabbing}
-		\hspace{2cm} \= \kill
-		\bf{#1--#2}	\> \href{#4}{#3}\ifthenelse{\not\isempty{#5}}{, #5}{} \\ % from--to Link To University[, Faculty]
-					\> #6 % Degree
-	\end{tabbing}
+%% Separator between contacts written on a single line
+\newcommand{\contactsep}{\enskip\textbullet\enskip}
+
+
+%% Compact list for sections (projects, skills)
+\newlist{compactitemize}{itemize}{1}
+\setlist[compactitemize]{label=\textemdash, parsep=0pt}
+
+
+%% Tighter list for bullets inside entries
+\newlist{supercompactitemize}{itemize}{1}
+\setlist[supercompactitemize]{
+	label=\textemdash,
+	nosep,
+	itemsep=.15em,
+	before=\vspace{.25\baselineskip},
+	after=\vspace{.5\baselineskip},
 }
 
 
-%% Table-like summary
-% environment
-\newenvironment{summary}
-{
-	\begin{tabbing}
-	\hspace{3cm} \= \kill
+%% Vertical space before an entry: none right after a section heading
+\makeatletter
+\newcommand{\entrygap}[1]{\if@nobreak\else\vspace{#1}\fi}
+\makeatother
+
+
+%% Dated entry: period on the left, organisation with place and position on the right,
+%% then a free-form description underneath
+% \job{from}{to}{organisation}[url]{place}{position}{description}
+\NewDocumentCommand{\job}{m m m o m m +m}{%
+	\filbreak  % start a new page rather than split the entry
+	\entrygap{\jobsep}
+	\par\noindent
+	\begin{tabularx}{\textwidth}[t]{@{}p{\datewidth}@{\hspace{\columngap}}X@{}}
+		\textbf{#1--} & \IfValueTF{#4}{\href{#4}{#3}}{#3}, #5 \\
+		\textbf{#2} & \textit{#6} \\
+	\end{tabularx}
+	\par\vspace{4.7pt}  % between the position line and the description
+	\noindent\hspace*{\dimexpr\datewidth+\columngap\relax}%
+	\begin{minipage}[t]{\dimexpr\textwidth-\datewidth-\columngap\relax}
+		#7
+	\end{minipage}
+	\par
 }
-{ \end{tabbing} }
 
-% command
-\newcommand{\summaryitem}[2]{
-	\textit{#1:} \> #2\\
+
+%% Education entry: period on the left, university with faculty and degree on the right
+% \education{from}{to}{university}{url}[faculty]{degree}
+\NewDocumentCommand{\education}{m m m m o m}{%
+	\entrygap{\educationsep}
+	\par\noindent
+	\begin{tabularx}{\textwidth}[t]{@{}p{\datewidth}@{\hspace{\columngap}}X@{}}
+		\textbf{#1--#2} & \href{#4}{#3}\IfValueT{#5}{, #5} \\
+		& #6 \\
+	\end{tabularx}
+	% A table leaves no room for the interline glue that normally precedes the next line.
+	% Give it back, so that a section heading that follows keeps its usual distance.
+	\par\vspace{4pt}
 }
 
 
-%% Bottom information about last update
+%% Key--value lines under the contacts (date of birth, languages)
+\NewDocumentEnvironment{summary}{}{\par\vspace{9pt}}{\par}
+
+\newcommand{\summaryitem}[2]{%
+	\par\noindent\makebox[\summarywidth][l]{\textit{#1:}}#2
+}
+
+
+%% Small gray text pinned to the bottom of the last page
+% NOTE: the line breaks inside this body are real spaces and take part in the layout
 \newcommand{\bottominfo}[1]{
 	\par\vfill{\footnotesize\color{gray}#1}
 }

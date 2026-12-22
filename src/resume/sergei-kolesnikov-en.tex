@@ -3,31 +3,28 @@
 
 \input{config.tex}
 \setmainlanguage[variant=uk]{english}
+\hypersetup{pdflang = {en-GB}}
+
+\title{Sergei Kolesnikov — Resume}
+\author{Sergei Kolesnikov}
 
 \begin{document}
 
-\begin{floatingfigure}[r]{3cm}
-	\vspace{-.5\baselineskip}
-	\includegraphics[width=3cm]{userpic}
-\end{floatingfigure}
+\begin{header}
+	\name{Sergei Kolesnikov}
 
-\title{Sergei Kolesnikov}
-\vspace{-.5\baselineskip}
+	\href{mailto:sergei@kolesnikov.se}{sergei@kolesnikov.se}\contactsep
+	\href{https://t.me/win0err}{@win0err}\contactsep
+	\href{https://kolesnikov.se/contacts.html}{kolesnikov.se/contacts.html}
 
-\begin{horizontalitemize}
-	\item \href{mailto:sergei@kolesnikov.se}{sergei@kolesnikov.se}
-	\item \href{https://t.me/win0err}{@win0err}
-	\item \href{https://kolesnikov.se/contacts.html}{kolesnikov.se/contacts.html}
-\end{horizontalitemize}
-
-\begin{summary}
-	\summaryitem{Date of birth}{\DTMdisplaydate{1994}{11}{8}{-1}}
-	\summaryitem{Languages}{Russian \textit{(native)}, English \textit{(B1)}}
-\end{summary}
+	\begin{summary}
+		\summaryitem{Date of birth}{\DTMdisplaydate{1994}{11}{8}{-1}}
+		\summaryitem{Languages}{Russian \textit{(native)}, English \textit{(B1)}}
+	\end{summary}
+\end{header}
 
 % ---------
 
-\vspace{-2\baselineskip}
 \section{Summary}
 
 I’m a software engineer from Moscow, Russia. I develop web applications and services.
@@ -42,71 +39,70 @@ I~learn quickly, care about detail, and love computer science.
 \job
 	{Mar 2024}{Present}
 	{VK.com}
-	{https://vk.company/en/}  % \href{https://vk.com/mini-apps}{VK Mini Apps} platform
+	[https://vk.company/en/]  % \href{https://vk.com/mini-apps}{VK Mini Apps} platform
 	{Moscow, Russia}
 	{Software Engineer}
 	{
-	  \textit{Technologies:} JavaScript/TypeScript, React; PHP/KPHP
+		\textit{Technologies:} JavaScript/TypeScript, React; PHP/KPHP
 	}
 
 \job
 	{Oct 2022}{Mar 2024}
 	{AnyCut}
-	{}
 	{Moscow, Russia}
 	{Senior Software Engineer}
 	{
-	  Launched an online service for calculating laser cutting costs.
+		Launched an online service for calculating laser cutting costs.
 
-	  \begin{supercompactitemize}
-		\item Designed and developed a client SPA, embeddable widget, and UI component library;
-		\item Gathered and analyzed business requirements, participated in system design and code review.
-	  \end{supercompactitemize}
+		\begin{supercompactitemize}
+			\item Designed and developed a client SPA, embeddable widget, and UI component library;
+			\item Gathered and analyzed business requirements, participated in system design and code review.
+		\end{supercompactitemize}
 
-	  \textit{Technologies:} JavaScript/TypeScript, Vue 3, Pinia
+		\textit{Technologies:} JavaScript/TypeScript, Vue 3, Pinia
 	}
 
 \job
 	{Feb 2019}{Oct 2022}
 	{Ingram Micro Cloud (CloudBlue)}
-	{https://www.cloudblue.com/}
+	[https://www.cloudblue.com/]
 	{Moscow, Russia}
 	{Software Engineer $\rightarrow$ Senior Software Engineer}
 	{
-	  Designed, planned and developed features for \href{https://connect.cloudblue.com/community/}{CloudBlue Connect}, a SaaS platform for the distribution of cloud services.
+		Designed, planned and developed features for \href{https://connect.cloudblue.com/community/}{CloudBlue Connect}, a SaaS platform for the distribution of cloud services.
 
-	  \begin{supercompactitemize}
-		  \item Led the frontend development of notification, branding, and validation services. \\ Introduced a highly customizable email notification system as a part of the notification service and implemented automatic testing of email templates;
-		  \item Implemented core components of the UI library, stabilised and speeded up end-to-end test runs, and contributed to other parts of the product;
-		  \item Wrote guidelines for frontend developers, onboarded newcomers, and reviewed code.
-	  \end{supercompactitemize}
+		\begin{supercompactitemize}
+			\item Led the frontend development of notification, branding, and validation services. \\ Introduced a highly customizable email notification system as a part of the notification service and implemented automatic testing of email templates;
+			\item Implemented core components of the UI library, stabilised and speeded up end-to-end test runs, and contributed to other parts of the product;
+			\item Wrote guidelines for frontend developers, onboarded newcomers, and reviewed code.
+		\end{supercompactitemize}
 
-	  \textbf{Miscellaneous}
+		\textbf{Miscellaneous}
 
-	  \begin{supercompactitemize}
-		\item Gave a talk at the ``MSK Vue.js'' meetup on ``\href{https://www.youtube.com/watch?v=Rz_RynHNZKg}{Functional programming with Vue and Vuex. Strengths. The most effective application points}'' \textit{(in Russian)}
-		\item Wrote an article ``\href{https://habr.com/ru/company/odin_ingram_micro/blog/526094/}{Organization of generic modules in Vuex}'' for the corporate blog \textit{(in Russian)}
-	  \end{supercompactitemize}
+		\begin{supercompactitemize}
+			\item Gave a talk at the ``MSK Vue.js'' meetup on ``\href{https://www.youtube.com/watch?v=Rz_RynHNZKg}{Functional programming with Vue and Vuex. Strengths. The most effective application points}'' \textit{(in Russian)}
+			\item Wrote an article ``\href{https://habr.com/ru/company/odin_ingram_micro/blog/526094/}{Organization of generic modules in Vuex}'' for the corporate blog \textit{(in Russian)}
+		\end{supercompactitemize}
 
-	  \textit{Technologies:} JavaScript, Vue 2, Vuex, WebSockets
+		\textit{Technologies:} JavaScript, Vue 2, Vuex, WebSockets
 	}
 
 \job
 	{Nov 2017}{Feb 2019}
 	{Tendertech}
-	{https://tendertech.ru/}
+	[https://tendertech.ru/]
 	{Moscow, Russia}
 	{Software Engineer}
 	{
-	  Designed and developed an internal CRM system for the bank guarantee issuing service.
+		Designed and developed an internal CRM system for the bank guarantee issuing service.
 
-	  \begin{supercompactitemize}
-		\item Designed and implemented core parts of the CRM system, integrated with email services;
-		\item Designed and implemented an email storage and processing module that significantly improved system performance;
-		\item Participated in backend and frontend code reviews. Led the development of the CRM frontend.
-	  \end{supercompactitemize}
+		\begin{supercompactitemize}
+			\item Designed and implemented core parts of the CRM system, integrated with email services;
+			\item Designed and implemented an email storage and processing module that significantly improved system performance;
+			\item Participated in backend and frontend code reviews. Led the development of the CRM frontend.
+		\end{supercompactitemize}
 
-	  \textit{Technologies:} Go, PHP, Slim, MySQL, PostgreSQL; JavaScript, React, Redux
+		\textit{Technologies:} Go, PHP, Slim, MySQL, PostgreSQL; JavaScript, React, Redux
 	}
 
 % ---------
@@ -120,29 +116,28 @@ I~learn quickly, care about detail, and love computer science.
 \job
 	{Feb 2021}{Jun 2021}
 	{MIREA --- Russian Technological University}
-	{https://english.mirea.ru/}
+	[https://english.mirea.ru/]
 	{Moscow, Russia}
 	{Ph.D. Student (teaching practice)}
 	{
-	  Led laboratory classes for undergraduate students on ``\textit{Software Application Development Technologies}'': taught them how to work with Docker, Docker Compose, and Ansible.
+		Led laboratory classes for undergraduate students on ``\textit{Software Application Development Technologies}'': taught them how to work with Docker, Docker Compose, and Ansible.
 	}
 
 \job
 	{Sep 2019}{Jun 2020}
 	{MIREA --- Russian Technological University}
-	{https://english.mirea.ru/}
+	[https://english.mirea.ru/]
 	{Moscow, Russia}
 	{Teaching Assistant}
 	{
-	  Led practical and laboratory classes for undergraduate students, and prepared materials and assignments for the classes and exams.
+		Led practical and laboratory classes for undergraduate students, and prepared materials and assignments for the classes and exams.
 
-	  \begin{supercompactitemize}
-	  	\item \textit{Object-Oriented Programming.} Teaching the basics of Java and OOP.
-		\item \textit{Software Development Technologies.} Teaching collaborative SPA development in JavaScript + React, unit testing, and applying CI/CD practices using GitHub Actions integration as an example (testing and deploying the application to Heroku).
-	  \end{supercompactitemize}
+		\begin{supercompactitemize}
+			\item \textit{Object-Oriented Programming.} Teaching the basics of Java and OOP.
+			\item \textit{Software Development Technologies.} Teaching collaborative SPA development in JavaScript + React, unit testing, and applying CI/CD practices using GitHub Actions integration as an example (testing and deploying the application to Heroku).
+		\end{supercompactitemize}
 	}
 
-\vspace{-.5\baselineskip}
 
 % ---------
 
@@ -152,21 +147,18 @@ I~learn quickly, care about detail, and love computer science.
 	{2019}{2023}
 	{MIREA --- Russian Technological University}
 	{https://english.mirea.ru/}
-	{}
 	{Lecturer/Researcher qualification}
 
 \education
 	{2017}{2019}
 	{MIREA --- Russian Technological University}
 	{https://english.mirea.ru/}
-	{}
 	{Master of Science in Computer Science, \textit{with honours}}
 
 \education
 	{2013}{2017}
 	{MIREA --- Russian Technological University}
 	{https://english.mirea.ru/}
-	{}
 	{Bachelor of Science in Computer Science}
 
 % ---------
