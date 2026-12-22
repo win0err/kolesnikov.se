@@ -70,6 +70,16 @@
 				<ol reversed>
 					<li>
 						<div>
+							<strong><a href="https://yy22kk.com" target="_blank" rel="noindex nofollow ugc">y2kmaster</a></strong>
+							wrote on <small><?php echo get_time_tag("2026-12-20T16:10:44+00:00"); ?></small>
+						</div>
+						<div>
+							<p>love the site :) thanks for keeping a guestbook.</p>
+						</div>
+					</li>
+
+					<li>
+						<div>
 							<strong><a href="https://example.com/" target="_blank" rel="noindex nofollow ugc">Timin</a></strong>
 							wrote on <small><?php echo get_time_tag("2026-12-14T22:45:51+00:00"); ?></small>
 						</div>
